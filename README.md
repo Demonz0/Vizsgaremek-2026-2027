@@ -26,3 +26,27 @@ Az alkalmazás egy relációs adatbázist használna, amely pontosan tíz, egym�
 A fejlesztés során kiemelt szerepet kapna a tesztelés. Ellenőrizni kellene többek között a kötelező mezők kitöltését, a hibás adatok kezelését, a jogosultságokat, a díjszámítás helyességét, valamint azt, hogy egy járműhöz vagy sofőrhöz ne lehessen azonos időpontra egymást kizáró fuvarokat rendelni. A tesztelés egységtesztekkel, API-tesztekkel és a felhasználói felület automatizált tesztjeivel történhetne.
 
 A projekt eredményeként egy átlátható, könnyen használható és bővíthető alkalmazás jönne létre, amely támogatja a költöztető- és fuvarozóvállalkozások napi munkáját. A rendszer bemutatná a teljes fejlesztési folyamatot a követelmények meghatározásától az adatbázis kialakításán és a programozáson át a tesztelésig és a dokumentáció elkészítéséig.
+
+## Főbb modulok és elvárt funkciók
+
+| **Modul** | **Elvárt funkció** |
+| --------- | ------------------ |
+| Felhasználók | Regisztráció, bejelentkezés, felhasználók kezelése, jogosultságok (adminisztrátor, diszpécser, ügyfél, sofőr) |
+| Ügyfelek | Ügyfelek adatainak rögzítése, módosítása, listázása és keresése |
+| Címek | Felrakodási és célállomási címek rögzítése, szerkesztése és kezelése |
+| Megrendelések | Új költöztetési és szállítási megrendelések felvétele, módosítása, listázása |
+| Megrendeléskezelés | Megrendelések státuszának nyomon követése (új, jóváhagyásra vár, ütemezve, folyamatban, teljesítve, lemondva) |
+| Járművek | Járművek adatainak felvitele, szerkesztése, listázása, rendszám, márka, típus, raktérfogat és teherbírás kezelése |
+| Sofőrök | Sofőrök adatainak kezelése, elérhetőségük és munkaviszonyuk nyilvántartása |
+| Fuvarszervezés | Megrendelésekhez járművek és sofőrök hozzárendelése, indulási és érkezési időpontok rögzítése |
+| Rakományok | Szállítandó tárgyak, mennyiségek, tömeg, térfogat és törékenység nyilvántartása |
+| Díjszabás | Szolgáltatások alapdíjának, kilométerdíjának és munkaerődíjának kezelése, várható szállítási költség kiszámítása |
+| Értékelések | Teljesített megrendelések értékelése, pontszámok és szöveges vélemények rögzítése |
+| Statisztika | Megrendelések száma, teljesített fuvarok, bevételek és ügyfélértékelések összesítése |
+
+
+## Adatmodell
+
+Az adatbázis tábláinak kapcsolatait az alábbi ábra szemlélteti.
+
+![Adatmodell](./docs/images/adatmodell.png)
