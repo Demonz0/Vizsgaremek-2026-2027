@@ -1,5 +1,5 @@
 # Vizsgaremek-2026-2027
-#[Figler Zalán](https://github.com/Zaza343/Vizsgaremek-2026-2027)
+# [Figler Zalán](https://github.com/Zaza343/Vizsgaremek-2026-2027)
 # # Költöztető alkalmazás – Vizsgaremek-tervezet
 # 1. A projekt bemutatása
 
